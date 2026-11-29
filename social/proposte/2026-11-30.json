@@ -2,7 +2,10 @@
   "data": "2026-11-30",
   "giorno": "lunedì",
   "marchio": "spettacolando",
-  "reti": ["instagram", "facebook"],
+  "reti": [
+    "instagram",
+    "facebook"
+  ],
   "orario": "12:30",
   "fuso": "Europe/Rome",
   "tipo": "carosello",
@@ -28,8 +31,18 @@
   "titolo_tiktok": "Un diciottesimo in rosa cipria",
   "nota_tiktok": "testo TikTok pronto ma lunedì solo Instagram (+Facebook) da calendario",
   "storie": [
-    {"file": "social/media/2026-11-30/storia-1.jpg", "origine": "foto/022-villaggio-natale.jpg", "scritta": "Dicembre è magia", "ora": "10:30"},
-    {"file": "social/media/2026-11-30/storia-2.jpg", "origine": "foto/020-mise-en-place.jpg", "scritta": "Una tavola in fiore", "ora": "19:30"}
+    {
+      "file": "social/media/2026-11-30/storia-1.jpg",
+      "origine": "foto/022-villaggio-natale.jpg",
+      "scritta": "Dicembre è magia",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-11-30/storia-2.jpg",
+      "origine": "foto/020-mise-en-place.jpg",
+      "scritta": "Una tavola in fiore",
+      "ora": "19:30"
+    }
   ],
   "conteggio_mese": {
     "instagram": "5/20 con questo carosello, 7/20 con le 2 storie (novembre; esclusi i post 'non uscito')",
@@ -38,5 +51,6 @@
   },
   "programmabile": true,
   "stato": "in attesa",
-  "nota": "Foto mai pubblicate (usata_social vuoto); 078, 076, 069 mai proposte prima. Tema diverso dall'ultimo carosello (arancio). Nessun volto di bambini, nessun personaggio protetto nel testo. L'iniziale 'M' non rivela il nome; evitata la 074 con il nome completo."
+  "nota": "Foto mai pubblicate (usata_social vuoto); 078, 076, 069 mai proposte prima. Tema diverso dall'ultimo carosello (arancio). Nessun volto di bambini, nessun personaggio protetto nel testo. L'iniziale 'M' non rivela il nome; evitata la 074 con il nome completo.",
+  "email_thread_id": "1a228d4a5dc50758"
 }
