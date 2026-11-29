@@ -1,0 +1,42 @@
+{
+  "data": "2026-11-30",
+  "giorno": "lunedì",
+  "marchio": "spettacolando",
+  "reti": ["instagram", "facebook"],
+  "orario": "12:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "diciottesimo in bianco e rosa cipria (torta tra colonne di rose con fiocco, parete di orsetti con il 18 luminoso, iniziale luminosa, bar dei distillati, tavola apparecchiata)",
+  "media": [
+    "social/media/2026-11-30/01.jpg",
+    "social/media/2026-11-30/02.jpg",
+    "social/media/2026-11-30/03.jpg",
+    "social/media/2026-11-30/04.jpg",
+    "social/media/2026-11-30/05.jpg"
+  ],
+  "media_origine": [
+    "foto/078-diciottesimo-bianco-rosa.jpg",
+    "foto/076-diciottesimo-bianco-rosa.jpg",
+    "foto/068-diciottesimo-bianco-rosa.jpg",
+    "foto/069-diciottesimo-bianco-rosa.jpg",
+    "foto/066-diciottesimo-bianco-rosa.jpg"
+  ],
+  "anteprima": "social/proposte/2026-11-30-anteprima.jpg",
+  "testo": "Diciotto anni in bianco e rosa cipria 🤍🌸\nUna torta a tre piani tra due colonne di rose con un grande fiocco, una parete di orsetti accanto al 18 luminoso, il bar dei distillati e tavole apparecchiate con fiori freschi: una festa romantica e raffinata, curata in ogni dettaglio.\n\nSogni un diciottesimo così? Scrivici su WhatsApp al 334 349 9808 e lo progettiamo insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #diciottesimo #18anni #festa18anni #allestimentifloreali #partyinrosa #partyplanner #compleanno #eventiangri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "18 anni in bianco e rosa 🤍🌸 Colonne di rose, orsetti e il 18 luminoso! Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #diciottesimo #18anni #festa #angri",
+  "titolo_tiktok": "Un diciottesimo in rosa cipria",
+  "nota_tiktok": "testo TikTok pronto ma lunedì solo Instagram (+Facebook) da calendario",
+  "storie": [
+    {"file": "social/media/2026-11-30/storia-1.jpg", "origine": "foto/022-villaggio-natale.jpg", "scritta": "Dicembre è magia", "ora": "10:30"},
+    {"file": "social/media/2026-11-30/storia-2.jpg", "origine": "foto/020-mise-en-place.jpg", "scritta": "Una tavola in fiore", "ora": "19:30"}
+  ],
+  "conteggio_mese": {
+    "instagram": "5/20 con questo carosello, 7/20 con le 2 storie (novembre; esclusi i post 'non uscito')",
+    "facebook": "2/20 con questo carosello",
+    "tiktok": "1/20 (nessun TikTok lunedì)"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Foto mai pubblicate (usata_social vuoto); 078, 076, 069 mai proposte prima. Tema diverso dall'ultimo carosello (arancio). Nessun volto di bambini, nessun personaggio protetto nel testo. L'iniziale 'M' non rivela il nome; evitata la 074 con il nome completo."
+}
