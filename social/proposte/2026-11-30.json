@@ -50,7 +50,8 @@
     "tiktok": "1/20 (nessun TikTok lunedì)"
   },
   "programmabile": true,
-  "stato": "in attesa",
+  "stato": "non programmata",
   "nota": "Foto mai pubblicate (usata_social vuoto); 078, 076, 069 mai proposte prima. Tema diverso dall'ultimo carosello (arancio). Nessun volto di bambini, nessun personaggio protetto nel testo. L'iniziale 'M' non rivela il nome; evitata la 074 con il nome completo.",
-  "email_thread_id": "1a228d4a5dc50758"
+  "email_thread_id": "1a228d4a5dc50758",
+  "nota_stato": "30/11 07:45: nessuna risposta all'email del 29/11 (thread 1a228d4a5dc50758), niente programmato"
 }
