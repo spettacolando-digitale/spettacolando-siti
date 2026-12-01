@@ -1,0 +1,53 @@
+{
+  "data": "2026-12-02",
+  "giorno": "mercoledì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "facebook",
+    "tiktok"
+  ],
+  "orario": "18:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "festa nel Paese delle Meraviglie (casetta luminosa con torta a piani, angolo del tè, segnaposto con orologio e tovagliolo a scacchi, trono della regina di cuori e fungo gigante)",
+  "media": [
+    "social/media/2026-12-02/01.jpg",
+    "social/media/2026-12-02/02.jpg",
+    "social/media/2026-12-02/03.jpg",
+    "social/media/2026-12-02/04.jpg"
+  ],
+  "media_origine": [
+    "foto/036-alice.jpg",
+    "foto/041-alice.jpg",
+    "foto/043-alice.jpg",
+    "foto/039-alice.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-02-anteprima.jpg",
+  "testo": "Un tè nel Paese delle Meraviglie 🫖♥️\nUna casetta luminosa, la torta a più piani tra tazzine e fiori, segnaposto a forma di orologio con tovaglioli a scacchi e un trono di cuori accanto al fungo gigante: ogni angolo racconta una favola.\n\nVuoi una festa così? Scrivici su WhatsApp al 334 349 9808 e la progettiamo insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #paesedellemeraviglie #festaatema #compleanno #partyplanner #allestimenti #teparty #eventiangri #salerno #festeacasa",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Una festa nel Paese delle Meraviglie 🫖♥️ Tè, orologi e scacchi! Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #festaatema #compleanno #angri #salerno",
+  "titolo_tiktok": "Un tè nel Paese delle Meraviglie",
+  "storie": [
+    {
+      "file": "social/media/2026-12-02/storia-1.jpg",
+      "origine": "foto/021-villaggio-natale.jpg",
+      "scritta": "Il Natale è arrivato",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-02/storia-2.jpg",
+      "origine": "foto/026-mise-en-place.jpg",
+      "scritta": "Ogni dettaglio conta",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "1/20 con questo carosello, 3/20 con le 2 storie (dicembre)",
+    "facebook": "1/20",
+    "tiktok": "1/20"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Foto mai pubblicate (usata_social vuoto), tema Alice mai usato: cambio netto dopo diciottesimi e pasticceria. Escluse 038 e 042 (nome della festeggiata visibile). Nessun volto di bambini; nel testo nessun personaggio protetto (solo riferimento letterario al Paese delle Meraviglie). Nessun video in archivio: carosello."
+}
