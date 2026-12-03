@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-04",
+  "giorno": "venerdì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "facebook"
+  ],
+  "orario": "12:30",
+  "fuso": "Europe/Rome",
+  "tipo": "post",
+  "tema": "villaggio di Natale: animatrice in costume con abito a petali di rosa tra archi in pietra, alberi con fiocchi rossi e camino",
+  "media": [
+    "social/media/2026-12-04/01.jpg"
+  ],
+  "media_origine": [
+    "foto/022-villaggio-natale.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-04-anteprima.jpg",
+  "testo": "Il Natale ha già bussato alla porta 🎄❤️\nTra archi in pietra illuminati, alberi con grandi fiocchi rossi e pacchi sotto le luci, i nostri personaggi in costume accolgono grandi e piccini in un villaggio tutto da vivere.\n\nVuoi la magia del Natale al tuo evento, in piazza, a scuola o in azienda? Scrivici su WhatsApp al 334 349 9808 e la costruiamo insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #villaggiodinatale #natale2026 #animazionenatalizia #personaggiincostume #eventinatalizi #allestimentinatalizi #magiadelnatale #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "La magia del villaggio di Natale 🎄❤️ Luci, fiocchi e personaggi in costume! Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #natale #villaggiodinatale #angri #salerno",
+  "titolo_tiktok": "Il villaggio di Natale",
+  "nota_tiktok": "testo TikTok pronto ma venerdì solo Instagram (+Facebook) da calendario",
+  "storie": [
+    {
+      "file": "social/media/2026-12-04/storia-1.jpg",
+      "origine": "foto/021-villaggio-natale.jpg",
+      "scritta": "Il Natale è arrivato",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-04/storia-2.jpg",
+      "origine": "foto/019-piccolo-principe.jpg",
+      "scritta": "Feste da favola",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "1/20 con questo post, 3/20 con le 2 storie (dicembre; nessun post ancora uscito o programmato a dicembre)",
+    "facebook": "1/20"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Foto 022 mai pubblicata (usata_social vuoto), tema stagionale per dicembre; volto in primo piano di un'animatrice adulta, nessun bambino. Storia 2 da foto 019 mai usata: nel testo nessun personaggio protetto. Pagina Facebook collegata in getBrandSettings: uscita automatica anche su Facebook."
+}
