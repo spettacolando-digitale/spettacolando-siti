@@ -2,7 +2,9 @@
   "data": "2026-12-06",
   "giorno": "domenica",
   "marchio": "spettacolando",
-  "reti": ["tiktok"],
+  "reti": [
+    "tiktok"
+  ],
   "orario": "18:30",
   "fuso": "Europe/Rome",
   "tipo": "carosello",
@@ -27,8 +29,18 @@
   "testo_tiktok": "Una pasticceria in pastello per una festa dolcissima 🍰💗 Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #festaatema #torta #allestimenti #angri",
   "titolo_tiktok": "Una festa in pasticceria",
   "storie": [
-    {"file": "social/media/2026-12-06/storia-1.jpg", "origine": "foto/052-minnie.jpg", "scritta": "Dolci dettagli", "ora": "10:30"},
-    {"file": "social/media/2026-12-06/storia-2.jpg", "origine": "foto/046-cerimonia-verde-bianco.jpg", "scritta": "Eleganza in verde e bianco", "ora": "19:30"}
+    {
+      "file": "social/media/2026-12-06/storia-1.jpg",
+      "origine": "foto/052-minnie.jpg",
+      "scritta": "Dolci dettagli",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-06/storia-2.jpg",
+      "origine": "foto/046-cerimonia-verde-bianco.jpg",
+      "scritta": "Eleganza in verde e bianco",
+      "ora": "19:30"
+    }
   ],
   "conteggio_mese": {
     "tiktok": "1/20 con questo carosello (dicembre: nessun TikTok uscito o programmato)",
@@ -36,5 +48,6 @@
   },
   "programmabile": true,
   "stato": "in attesa",
-  "nota": "Foto 001, 002, 008, 009, 013 mai pubblicate (usata_social vuoto). Nessun volto di bambini. Storia 1 da foto 052: inquadratura con soli fiori e caramelle, nessun personaggio visibile né citato. Domenica TikTok ammesso: quota dicembre libera (0/20)."
+  "nota": "Foto 001, 002, 008, 009, 013 mai pubblicate (usata_social vuoto). Nessun volto di bambini. Storia 1 da foto 052: inquadratura con soli fiori e caramelle, nessun personaggio visibile né citato. Domenica TikTok ammesso: quota dicembre libera (0/20).",
+  "email_thread_id": "1a247b9a0159c6d9"
 }
