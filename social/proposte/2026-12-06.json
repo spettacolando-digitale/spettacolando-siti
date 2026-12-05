@@ -1,0 +1,40 @@
+{
+  "data": "2026-12-06",
+  "giorno": "domenica",
+  "marchio": "spettacolando",
+  "reti": ["tiktok"],
+  "orario": "18:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "festa a tema pasticceria in pastello (vetrina menta e rosa illuminata di sera, torta scenografica, tavolino da tè con macarons)",
+  "media": [
+    "social/media/2026-12-06/01.jpg",
+    "social/media/2026-12-06/02.jpg",
+    "social/media/2026-12-06/03.jpg",
+    "social/media/2026-12-06/04.jpg",
+    "social/media/2026-12-06/05.jpg"
+  ],
+  "media_origine": [
+    "foto/009-pasticceria-pastello.jpg",
+    "foto/002-pasticceria-pastello.jpg",
+    "foto/008-pasticceria-pastello.jpg",
+    "foto/001-pasticceria-pastello.jpg",
+    "foto/013-pasticceria-pastello.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-06-anteprima.jpg",
+  "testo": "Una pasticceria tutta da vivere 🍰💗\nVetrine color menta e rosa, una torta scenografica con gelati, ciambelle e lecca-lecca, e un tavolino da tè con macarons tra le rose: una festa dolce in ogni dettaglio.\n\nVuoi un allestimento così per la tua festa? Scrivici su WhatsApp al 334 349 9808 e lo progettiamo insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #festaatema #allestimenti #compleanno #tortascenografica #sweettable #colpastello #partyplanner #angri #salerno",
+  "nota_testo": "testo Instagram pronto per riuso; domenica da calendario esce solo TikTok",
+  "testo_tiktok": "Una pasticceria in pastello per una festa dolcissima 🍰💗 Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #festaatema #torta #allestimenti #angri",
+  "titolo_tiktok": "Una festa in pasticceria",
+  "storie": [
+    {"file": "social/media/2026-12-06/storia-1.jpg", "origine": "foto/052-minnie.jpg", "scritta": "Dolci dettagli", "ora": "10:30"},
+    {"file": "social/media/2026-12-06/storia-2.jpg", "origine": "foto/046-cerimonia-verde-bianco.jpg", "scritta": "Eleganza in verde e bianco", "ora": "19:30"}
+  ],
+  "conteggio_mese": {
+    "tiktok": "1/20 con questo carosello (dicembre: nessun TikTok uscito o programmato)",
+    "instagram": "2/20 con le 2 storie (dicembre: nessun post uscito o programmato)"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Foto 001, 002, 008, 009, 013 mai pubblicate (usata_social vuoto). Nessun volto di bambini. Storia 1 da foto 052: inquadratura con soli fiori e caramelle, nessun personaggio visibile né citato. Domenica TikTok ammesso: quota dicembre libera (0/20)."
+}
