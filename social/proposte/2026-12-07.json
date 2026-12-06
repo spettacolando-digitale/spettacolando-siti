@@ -1,0 +1,50 @@
+{
+  "data": "2026-12-07",
+  "giorno": "lunedì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "facebook"
+  ],
+  "orario": "12:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "festa di compleanno in rosa e giallo pastello: casetta scenografica con fiocco, torta a piani, mascotte in costume, parete di donuts e scatoline regalo",
+  "media": [
+    "social/media/2026-12-07/01.jpg",
+    "social/media/2026-12-07/02.jpg",
+    "social/media/2026-12-07/03.jpg"
+  ],
+  "media_origine": [
+    "foto/051-minnie.jpg",
+    "foto/049-minnie.jpg",
+    "foto/050-minnie.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-07-anteprima.jpg",
+  "testo": "Una festa in rosa e giallo, dolce come una favola 🎀💛\nUna casetta scenografica con il fiocco, la torta a piani tra fiori freschi e palloncini pastello, la parete di donuts e le scatoline regalo per gli ospiti… e le mascotte in costume ad accogliere tutti!\n\nVuoi una festa così per il tuo compleanno? Scrivici su WhatsApp al 334 349 9808 e la progettiamo insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #festadicompleanno #festaatema #allestimenti #mascotte #donutwall #palloncini #partyplanner #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Una festa in rosa e giallo, dolce come una favola 🎀💛 Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #festadicompleanno #festaatema #allestimenti #angri",
+  "titolo_tiktok": "Una festa in rosa e giallo",
+  "nota_tiktok": "testo TikTok pronto ma lunedì solo Instagram (+Facebook) da calendario",
+  "storie": [
+    {
+      "file": "social/media/2026-12-07/storia-1.jpg",
+      "origine": "foto/046-cerimonia-verde-bianco.jpg",
+      "scritta": "Cerimonie da ricordare",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-07/storia-2.jpg",
+      "origine": "foto/063-diciottesimo-bianco-rosa.jpg",
+      "scritta": "Ogni dettaglio, su misura",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "1/20 con questo post, 3/20 con le 2 storie (dicembre; nessun post ancora uscito o programmato a dicembre)",
+    "facebook": "1/20"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Foto 049-051 mai pubblicate (usata_social vuoto); tema diverso dalle ultime proposte (pasticceria, villaggio di Natale, Alice). Nessun volto di bambini; nel testo nessun nome di personaggi protetti (solo 'mascotte in costume'). Pagina Facebook collegata in getBrandSettings: uscita automatica anche su Facebook. Metricool: nessun post programmato a dicembre."
+}
