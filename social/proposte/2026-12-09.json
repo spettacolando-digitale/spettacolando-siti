@@ -2,7 +2,11 @@
   "data": "2026-12-09",
   "giorno": "mercoledì",
   "marchio": "spettacolando",
-  "reti": ["instagram", "tiktok", "facebook"],
+  "reti": [
+    "instagram",
+    "tiktok",
+    "facebook"
+  ],
   "orario": "18:30",
   "fuso": "Europe/Rome",
   "tipo": "carosello",
@@ -27,8 +31,18 @@
   "testo_tiktok": "Una festa leggera come una nuvola ☁️⭐ Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #festadicompleanno #allestimenti #palloncini #angri",
   "titolo_tiktok": "Una festa leggera come una nuvola",
   "storie": [
-    {"file": "social/media/2026-12-09/storia-1.jpg", "origine": "foto/070-diciottesimo-bianco-rosa.jpg", "scritta": "Ogni festa, un’idea", "ora": "10:30"},
-    {"file": "social/media/2026-12-09/storia-2.jpg", "origine": "foto/040-alice.jpg", "scritta": "Dolci pause da favola", "ora": "19:30"}
+    {
+      "file": "social/media/2026-12-09/storia-1.jpg",
+      "origine": "foto/070-diciottesimo-bianco-rosa.jpg",
+      "scritta": "Ogni festa, un’idea",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-09/storia-2.jpg",
+      "origine": "foto/040-alice.jpg",
+      "scritta": "Dolci pause da favola",
+      "ora": "19:30"
+    }
   ],
   "conteggio_mese": {
     "instagram": "1/20 con questo post, 3/20 con le 2 storie (dicembre; nessun post uscito o programmato a dicembre)",
@@ -37,5 +51,6 @@
   },
   "programmabile": true,
   "stato": "in attesa",
-  "nota": "Nessun video in archivio: carosello. Foto 015-018 e 033 usate l'11/10 (oltre 8 settimane fa); tema diverso dalle ultime proposte (minnie, pasticceria, villaggio di Natale, Alice). Nessun volto di bambini; nel testo nessun nome di personaggi protetti. Pagina Facebook collegata in getBrandSettings: uscita automatica anche su Facebook. Metricool: nessun post programmato a dicembre."
+  "nota": "Nessun video in archivio: carosello. Foto 015-018 e 033 usate l'11/10 (oltre 8 settimane fa); tema diverso dalle ultime proposte (minnie, pasticceria, villaggio di Natale, Alice). Nessun volto di bambini; nel testo nessun nome di personaggi protetti. Pagina Facebook collegata in getBrandSettings: uscita automatica anche su Facebook. Metricool: nessun post programmato a dicembre.",
+  "email_thread_id": "1a2572cbbd093c86"
 }
