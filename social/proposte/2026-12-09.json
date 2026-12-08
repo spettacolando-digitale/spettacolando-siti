@@ -1,0 +1,41 @@
+{
+  "data": "2026-12-09",
+  "giorno": "mercoledì",
+  "marchio": "spettacolando",
+  "reti": ["instagram", "tiktok", "facebook"],
+  "orario": "18:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "festa fiabesca in menta, azzurro e avorio: aviatore e volpe, frase scritta a mano sul fondale, nuvole di palloncini con stelle dorate, donuts e macarons verdi, torta a piani",
+  "media": [
+    "social/media/2026-12-09/01.jpg",
+    "social/media/2026-12-09/02.jpg",
+    "social/media/2026-12-09/03.jpg",
+    "social/media/2026-12-09/04.jpg",
+    "social/media/2026-12-09/05.jpg"
+  ],
+  "media_origine": [
+    "foto/015-piccolo-principe.jpg",
+    "foto/017-piccolo-principe.jpg",
+    "foto/016-piccolo-principe.jpg",
+    "foto/018-piccolo-principe.jpg",
+    "foto/033-piccolo-principe.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-09-anteprima.jpg",
+  "testo": "Una festa leggera come una nuvola ☁️⭐\nPalloncini menta, azzurro e avorio punteggiati di stelle dorate, un piccolo aviatore con la sua volpe, donuts e macarons verdi e una torta a piani tutta da scoprire. E sul fondale una frase che ricorda che l'essenziale si vede col cuore 💚\n\nVuoi una festa così per il tuo compleanno o la tua cerimonia? Scrivici su WhatsApp al 334 349 9808 e la progettiamo insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #festadicompleanno #festaatema #allestimenti #palloncini #sweettable #primocompleanno #partyplanner #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Una festa leggera come una nuvola ☁️⭐ Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #festadicompleanno #allestimenti #palloncini #angri",
+  "titolo_tiktok": "Una festa leggera come una nuvola",
+  "storie": [
+    {"file": "social/media/2026-12-09/storia-1.jpg", "origine": "foto/070-diciottesimo-bianco-rosa.jpg", "scritta": "Ogni festa, un’idea", "ora": "10:30"},
+    {"file": "social/media/2026-12-09/storia-2.jpg", "origine": "foto/040-alice.jpg", "scritta": "Dolci pause da favola", "ora": "19:30"}
+  ],
+  "conteggio_mese": {
+    "instagram": "1/20 con questo post, 3/20 con le 2 storie (dicembre; nessun post uscito o programmato a dicembre)",
+    "tiktok": "1/20",
+    "facebook": "1/20"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Nessun video in archivio: carosello. Foto 015-018 e 033 usate l'11/10 (oltre 8 settimane fa); tema diverso dalle ultime proposte (minnie, pasticceria, villaggio di Natale, Alice). Nessun volto di bambini; nel testo nessun nome di personaggi protetti. Pagina Facebook collegata in getBrandSettings: uscita automatica anche su Facebook. Metricool: nessun post programmato a dicembre."
+}
