@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-11",
+  "giorno": "venerdì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "facebook"
+  ],
+  "orario": "12:30",
+  "fuso": "Europe/Rome",
+  "tipo": "post",
+  "tema": "diciottesimo in bianco e rosa cipria: Parfum Bar con essenze da miscelare, boccette in cristallo e segnaposto personalizzati",
+  "media": [
+    "social/media/2026-12-11/01.jpg"
+  ],
+  "media_origine": [
+    "foto/080-diciottesimo-bianco-rosa.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-11-anteprima.jpg",
+  "testo": "Al suo diciottesimo, ogni ospite è tornato a casa con un profumo creato da sé ✨\nIl nostro Parfum Bar: essenze da miscelare, boccette in cristallo, etichette personalizzate e rose cipria. Un'idea elegante che i vostri invitati non dimenticheranno 🤍\n\nVuoi un angolo così per i tuoi 18 anni, un matrimonio o una cerimonia? Scrivici su WhatsApp al 334 349 9808 e lo progettiamo insieme 💌\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #diciottesimo #18anni #parfumbar #allestimenti #ideeperfeste #eventieleganti #partyplanner #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Ogni ospite torna a casa con il suo profumo ✨ Il nostro Parfum Bar per i 18 anni. Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #diciottesimo #parfumbar #allestimenti #angri",
+  "titolo_tiktok": "Il Parfum Bar per i 18 anni",
+  "nota_tiktok": "venerdì solo Instagram (+Facebook) da calendario",
+  "storie": [
+    {
+      "file": "social/media/2026-12-11/storia-1.jpg",
+      "origine": "foto/012-pasticceria-pastello.jpg",
+      "scritta": "Ogni dettaglio, una favola",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-11/storia-2.jpg",
+      "origine": "foto/004-pasticceria-pastello.jpg",
+      "scritta": "Tè, fiori e dolcezza",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "1/20 con questo post, 3/20 con le 2 storie (dicembre; nessun post uscito o programmato a dicembre)",
+    "facebook": "1/20"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Foto 080 mai usata né proposta; tema nuovo (Parfum Bar) rispetto alle ultime proposte. Nessun volto; nessun personaggio protetto. Scartata la 074 (tableau con nomi e cognomi degli invitati). Storie: 012 mai usata, 004 usata il 09/10 (oltre 8 settimane). Pagina Facebook collegata in getBrandSettings. Metricool: nessun post programmato a dicembre."
+}
