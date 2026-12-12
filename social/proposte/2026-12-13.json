@@ -1,0 +1,52 @@
+{
+  "data": "2026-12-13",
+  "giorno": "domenica",
+  "marchio": "spettacolando",
+  "reti": [
+    "tiktok"
+  ],
+  "orario": "18:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "diciottesimo in arancio e nero: torre di pacchi regalo col nome, sala con centrotavola di rose e strelitzie, salottino in velluto con orsetti, scaffali scenografici",
+  "media": [
+    "social/media/2026-12-13/01.jpg",
+    "social/media/2026-12-13/02.jpg",
+    "social/media/2026-12-13/03.jpg",
+    "social/media/2026-12-13/04.jpg",
+    "social/media/2026-12-13/05.jpg"
+  ],
+  "media_origine": [
+    "foto/058-diciottesimo-arancio.jpg",
+    "foto/054-diciottesimo-arancio.jpg",
+    "foto/056-diciottesimo-arancio.jpg",
+    "foto/045-diciottesimo-arancio.jpg",
+    "foto/060-diciottesimo-arancio.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-13-anteprima.jpg",
+  "testo": "Un diciottesimo tutto in arancio e nero 🧡🖤\nUna torre di pacchi regalo con il nome del festeggiato, centrotavola di rose e strelitzie, un salottino in velluto e decine di orsetti a fare festa: ogni angolo pensato per stupire.\n\nVuoi un allestimento così per i tuoi 18 anni? Scrivici su WhatsApp al 334 349 9808 e lo progettiamo insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #diciottesimo #18anni #festa18anni #allestimenti #ideeperfeste #partyplanner #centrotavola #angri #salerno",
+  "nota_testo": "testo Instagram pronto per riuso; domenica da calendario esce solo TikTok",
+  "testo_tiktok": "Un diciottesimo in arancio e nero 🧡🖤 Pacchi regalo, fiori e orsetti ovunque. Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #diciottesimo #18anni #allestimenti #angri",
+  "titolo_tiktok": "Un diciottesimo in arancio e nero",
+  "storie": [
+    {
+      "file": "social/media/2026-12-13/storia-1.jpg",
+      "origine": "foto/021-villaggio-natale.jpg",
+      "scritta": "La magia del Natale",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-13/storia-2.jpg",
+      "origine": "foto/026-mise-en-place.jpg",
+      "scritta": "Ogni tavola, un racconto",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "tiktok": "1/20 con questo carosello (dicembre: nessun TikTok uscito o programmato)",
+    "instagram": "2/20 con le 2 storie (dicembre: nessun post uscito o programmato)"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Foto 058, 054, 056, 045, 060 mai pubblicate (usata_social vuoto). Nessun volto. Il tema dell'evento richiama un marchio di moda (loghi visibili su cuscini e scaffali): nel testo nessun marchio citato; foto con logo più grande (024) esclusa. Storie: 021 (villaggio di Natale, nessun volto) e 026 (mise en place). Domenica TikTok ammesso: quota dicembre libera (0/20, getScheduledPosts vuoto)."
+}
