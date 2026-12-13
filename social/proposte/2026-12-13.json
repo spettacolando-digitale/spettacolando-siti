@@ -47,7 +47,14 @@
     "instagram": "2/20 con le 2 storie (dicembre: nessun post uscito o programmato)"
   },
   "programmabile": true,
-  "stato": "in attesa",
+  "stato": "programmato",
   "nota": "Foto 058, 054, 056, 045, 060 mai pubblicate (usata_social vuoto). Nessun volto. Il tema dell'evento richiama un marchio di moda (loghi visibili su cuscini e scaffali): nel testo nessun marchio citato; foto con logo più grande (024) esclusa. Storie: 021 (villaggio di Natale, nessun volto) e 026 (mise en place). Domenica TikTok ammesso: quota dicembre libera (0/20, getScheduledPosts vuoto).",
-  "email_thread_id": "1a26bc17e8e2cf1d"
+  "email_thread_id": "1a26bc17e8e2cf1d",
+  "approvazione": "email di Raffaella 'Ok' (12/12 22:44)",
+  "id_metricool": {
+    "tiktok": 465943400,
+    "storia-1": 465943413,
+    "storia-2": 465943424
+  },
+  "facebook": "Pagina collegata in Metricool, ma oggi nessun post Instagram (solo storie): niente Facebook"
 }
