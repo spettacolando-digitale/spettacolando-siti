@@ -1,0 +1,53 @@
+{
+  "data": "2026-12-14",
+  "giorno": "lunedì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "facebook"
+  ],
+  "orario": "12:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "bianco, verde e oro: angolo con iniziali dorate e colonne di fiori, dettaglio composizione, cornice dorata del 16° compleanno, tavola con runner verde salvia",
+  "media": [
+    "social/media/2026-12-14/01.jpg",
+    "social/media/2026-12-14/02.jpg",
+    "social/media/2026-12-14/03.jpg",
+    "social/media/2026-12-14/04.jpg"
+  ],
+  "media_origine": [
+    "foto/044-cerimonia-verde-bianco.jpg",
+    "foto/046-cerimonia-verde-bianco.jpg",
+    "foto/047-cerimonia-verde-bianco.jpg",
+    "foto/020-mise-en-place.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-14-anteprima.jpg",
+  "testo": "Bianco, verde e oro: la nostra palette preferita per le occasioni importanti 🤍🌿\nComposizioni di rose bianche e pampas, iniziali dorate, strutture in oro e tavole con runner verde salvia e fiori freschi. Eleganza naturale, dal compleanno alla cerimonia.\n\nStai organizzando una festa o una cerimonia? Scrivici su WhatsApp al 334 349 9808 e la progettiamo insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #allestimenti #allestimentifloreali #cerimonia #compleanno #matrimonio #eventieleganti #flowerdesign #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Bianco, verde e oro 🤍🌿 Fiori, iniziali dorate e tavole eleganti. Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #allestimenti #cerimonia #flowerdesign #angri",
+  "titolo_tiktok": "Bianco, verde e oro",
+  "nota_tiktok": "lunedì solo Instagram (+Facebook) da calendario",
+  "storie": [
+    {
+      "file": "social/media/2026-12-14/storia-1.jpg",
+      "origine": "foto/022-villaggio-natale.jpg",
+      "scritta": "Il Natale è già qui",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-14/storia-2.jpg",
+      "origine": "foto/035-pigiama-party.jpg",
+      "scritta": "Pigiama party da sogno",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "3/20 con questo carosello, 5/20 con le 2 storie (dicembre: 2 storie uscite il 13/12)",
+    "facebook": "1/20",
+    "tiktok": "1/20 (invariato)"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Foto 044, 046 (ritaglio dettaglio), 047, 020 mai pubblicate. Nessun volto. Tema diverso dai due diciottesimi della settimana scorsa. Foto 047 mostra cartello '16° compleanno' con nome: testo generico. Storie: 022 (figurante adulta in costume natalizio, nessun bambino) e 035 (pigiama party, nessuna persona)."
+}
