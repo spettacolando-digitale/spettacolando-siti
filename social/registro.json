@@ -220,11 +220,14 @@
       "social/media/2026-12-13/04.jpg",
       "social/media/2026-12-13/05.jpg"
     ],
-    "stato": "programmato",
+    "stato": "pubblicato",
     "id_metricool": {
       "tiktok": 465943400
     },
-    "nota": "approvato via email ('Ok', 12/12); autoPublish true"
+    "nota": "approvato via email ('Ok', 12/12); autoPublish true | verificato 14/12: publicUrl presente",
+    "link": {
+      "tiktok": "https://www.tiktok.com/@spettacolandoeventi/video/7718842759351749910"
+    }
   },
   {
     "data": "2026-12-13",
@@ -237,11 +240,14 @@
     "media": [
       "social/media/2026-12-13/storia-1.jpg"
     ],
-    "stato": "programmato",
+    "stato": "pubblicato",
     "id_metricool": {
       "instagram": 465943413
     },
-    "nota": "storia automatica; approvato via email ('Ok', 12/12); autoPublish true"
+    "nota": "storia automatica; approvato via email ('Ok', 12/12); autoPublish true | verificato 14/12: publicUrl presente",
+    "link": {
+      "instagram": "https://www.instagram.com/stories/spettacolandoeventi/4051145977901159544"
+    }
   },
   {
     "data": "2026-12-13",
@@ -254,10 +260,13 @@
     "media": [
       "social/media/2026-12-13/storia-2.jpg"
     ],
-    "stato": "programmato",
+    "stato": "pubblicato",
     "id_metricool": {
       "instagram": 465943424
     },
-    "nota": "storia automatica; approvato via email ('Ok', 12/12); autoPublish true"
+    "nota": "storia automatica; approvato via email ('Ok', 12/12); autoPublish true | verificato 14/12: publicUrl presente",
+    "link": {
+      "instagram": "https://www.instagram.com/stories/spettacolandoeventi/4051418063970339756"
+    }
   }
 ]
