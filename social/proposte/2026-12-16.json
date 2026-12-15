@@ -1,0 +1,55 @@
+{
+  "data": "2026-12-16",
+  "giorno": "mercoledì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "tiktok",
+    "facebook"
+  ],
+  "orario": "18:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "pasticceria in pastello menta e rosa: vetrina con tendina a righe, torta con dolcetti in pasta di zucchero, tavolino da tè con macarons e donuts, dettaglio torta, nicchie con logo",
+  "media": [
+    "social/media/2026-12-16/01.jpg",
+    "social/media/2026-12-16/02.jpg",
+    "social/media/2026-12-16/03.jpg",
+    "social/media/2026-12-16/04.jpg",
+    "social/media/2026-12-16/05.jpg"
+  ],
+  "media_origine": [
+    "foto/014-pasticceria-pastello.jpg",
+    "foto/002-pasticceria-pastello.jpg",
+    "foto/008-pasticceria-pastello.jpg",
+    "foto/000-pasticceria-pastello.jpg",
+    "foto/010-pasticceria-pastello.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-16-anteprima.jpg",
+  "testo": "Benvenuti nella nostra pasticceria in pastello 🍰🌸\nUna vetrina menta e rosa con la tendina a righe, una torta piena di dolcetti in pasta di zucchero, un tavolino da tè con macarons, donuts e fiori freschi. Ogni dettaglio pensato per una festa dolce da guardare (e da gustare).\n\nVuoi una festa così per il tuo compleanno o la tua cerimonia? Scrivici su WhatsApp al 334 349 9808 e la progettiamo insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #festadicompleanno #festaatema #allestimenti #sweettable #cakedesign #partyplanner #pastello #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Una pasticceria in pastello tutta da festeggiare 🍰🌸 Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #festadicompleanno #allestimenti #sweettable #angri",
+  "titolo_tiktok": "Una pasticceria in pastello",
+  "storie": [
+    {
+      "file": "social/media/2026-12-16/storia-1.jpg",
+      "origine": "foto/022-villaggio-natale.jpg",
+      "scritta": "Atmosfere di Natale",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-16/storia-2.jpg",
+      "origine": "foto/041-alice.jpg",
+      "scritta": "Un tè tra le meraviglie",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "3/20 con questo carosello, 5/20 con le 2 storie (dicembre: 2 storie uscite il 13/12)",
+    "tiktok": "2/20",
+    "facebook": "1/20"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Nessun video in archivio: carosello. Tema pasticceria usato l'ultima volta il 09/10 (oltre 8 settimane); foto 014, 002, 008, 000, 010 mai pubblicate. Nessun volto. Nome 'Ylenia' sulla torta (slide 2), testo generico. Storie: 022 (figurante adulta in costume natalizio) e 041 (tavolino da tè, nessuna persona). Pagina Facebook collegata in getBrandSettings."
+}
