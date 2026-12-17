@@ -1,0 +1,46 @@
+{
+  "data": "2026-12-18",
+  "giorno": "venerdì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "facebook"
+  ],
+  "orario": "12:30",
+  "fuso": "Europe/Rome",
+  "tipo": "post",
+  "tema": "diciottesimo in bianco e rosa: torta a tre piani tra colonne di rose, fiocco cipria, candele e fiori",
+  "media": [
+    "social/media/2026-12-18/01.jpg"
+  ],
+  "media_origine": [
+    "foto/064-diciottesimo-bianco-rosa.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-18-anteprima.jpg",
+  "testo": "Un diciottesimo in bianco e rosa 🤍🌸\nDue colonne di rose e ortensie, un grande fiocco cipria e la torta a tre piani al centro, tra candele e fiori freschi. Un angolo pensato per la foto più bella della serata.\n\nStai organizzando i tuoi 18 anni o una festa importante? Scrivici su WhatsApp al 334 349 9808 e lo progettiamo insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #diciottesimo #18anni #festadicompleanno #allestimenti #floraldesign #cakedesign #partyplanner #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Un diciottesimo in bianco e rosa 🤍🌸 Rose, fiocco e torta a tre piani. Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #diciottesimo #18anni #allestimenti #angri",
+  "nota_tiktok": "Venerdì solo Instagram (+ Facebook): testo TikTok pronto ma non programmato.",
+  "storie": [
+    {
+      "file": "social/media/2026-12-18/storia-1.jpg",
+      "origine": "foto/022-villaggio-natale.jpg",
+      "scritta": "Atmosfere di Natale",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-18/storia-2.jpg",
+      "origine": "foto/065-diciottesimo-bianco-rosa.jpg",
+      "scritta": "Diciotto anni da ricordare",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "3/20 con questo post, 5/20 con le 2 storie (dicembre: 2 storie uscite il 13/12)",
+    "tiktok": "1/20 (nessun TikTok venerdì)",
+    "facebook": "1/20"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Nessun video in archivio. Tema diciottesimo bianco-rosa mai pubblicato; foto 064 mai usata (la 080 era stata proposta l'11/12 ma non uscita). Ritaglio 4:5 che toglie il soffitto. Nessuna persona. Storie: 022 (figurante adulta in costume natalizio, a una settimana da Natale) e 065 (numero 18 luminoso con orsetti). Pagina Facebook collegata in getBrandSettings."
+}
