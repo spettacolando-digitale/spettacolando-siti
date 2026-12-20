@@ -1,0 +1,55 @@
+{
+  "data": "2026-12-21",
+  "giorno": "lunedì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "facebook"
+  ],
+  "orario": "12:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "festa nel Paese delle Meraviglie: casetta luminosa con torta a piani e trono, tavola a quadretti con piatto-orologio, angolo del tè con cupcake, tavolata con scatoline e fiori, fungo a pois e scacchiera",
+  "media": [
+    "social/media/2026-12-21/01.jpg",
+    "social/media/2026-12-21/02.jpg",
+    "social/media/2026-12-21/03.jpg",
+    "social/media/2026-12-21/04.jpg",
+    "social/media/2026-12-21/05.jpg"
+  ],
+  "media_origine": [
+    "foto/036-alice.jpg",
+    "foto/043-alice.jpg",
+    "foto/040-alice.jpg",
+    "foto/038-alice.jpg",
+    "foto/039-alice.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-21-anteprima.jpg",
+  "testo": "Un tè nel Paese delle Meraviglie 🫖🃏\nUna casetta luminosa con la torta a piani, il trono della regina, tavole a quadretti con piatti-orologio, tazzine spaiate e fiori freschi. Ogni angolo è una sorpresa, proprio come nella fiaba.\n\nSogni una festa a tema così per il tuo compleanno? Scrivici su WhatsApp al 334 349 9808 e la progettiamo insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #festaatema #festadicompleanno #paesedellemeraviglie #teadellemeraviglie #allestimenti #partyplanner #sweettable #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Un tè nel Paese delle Meraviglie 🫖🃏 Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #festaatema #festadicompleanno #allestimenti #angri",
+  "titolo_tiktok": "Un tè nel Paese delle Meraviglie",
+  "nota_tiktok": "lunedì solo Instagram (+Facebook) da calendario: testo TikTok pronto ma non programmato",
+  "storie": [
+    {
+      "file": "social/media/2026-12-21/storia-1.jpg",
+      "origine": "foto/022-villaggio-natale.jpg",
+      "scritta": "Buone feste",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-21/storia-2.jpg",
+      "origine": "foto/059-pigiama-party.jpg",
+      "scritta": "Pigiama party in rosa",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "3/20 con questo carosello, 5/20 con le 2 storie (dicembre: 2 storie uscite il 13/12)",
+    "facebook": "1/20",
+    "tiktok": "1/20 (invariato)"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Nessun video in archivio. Tema Alice proposto il 02/12 ma mai uscito; foto 036, 043, 040, 038, 039 mai pubblicate. Nessuna persona reale (solo sagome). Nome 'Maria' sulle tovagliette (slide 4), testo generico e senza nomi di personaggi protetti. Storie: 022 (figurante adulta in costume natalizio, a 4 giorni da Natale) e 059 (pigiama party, nessuna persona). Pagina Facebook collegata in getBrandSettings."
+}
