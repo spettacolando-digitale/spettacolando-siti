@@ -1,0 +1,51 @@
+{
+  "data": "2026-12-23",
+  "giorno": "mercoledì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "tiktok",
+    "facebook"
+  ],
+  "orario": "18:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "villaggio di Natale tra archi in pietra: galleria con pan di zenzero e slitta, dama delle feste in costume, alberi argento con fiocchi rossi e pacchi regalo",
+  "media": [
+    "social/media/2026-12-23/01.jpg",
+    "social/media/2026-12-23/02.jpg",
+    "social/media/2026-12-23/03.jpg"
+  ],
+  "media_origine": [
+    "foto/023-villaggio-natale.jpg",
+    "foto/022-villaggio-natale.jpg",
+    "foto/021-villaggio-natale.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-23-anteprima.jpg",
+  "testo": "Aspettando il Natale tra archi di pietra 🎄✨\nUn villaggio di Natale vero: omini di pan di zenzero, slitta, casette e luci calde, una dama delle feste ad accogliere i bambini e un angolo con alberi innevati e pacchi regalo. Così trasformiamo uno spazio in una favola.\n\nVuoi un allestimento natalizio per la tua festa, il tuo locale o il tuo evento? Scrivici su WhatsApp al 334 349 9808 ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #villaggiodinatale #natale2026 #allestimentinatalizi #eventinatalizi #allestimenti #partyplanner #magiadelnatale #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Aspettando il Natale nel nostro villaggio tra archi di pietra 🎄✨ Allestimenti natalizi su misura: scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #villaggiodinatale #natale #allestimenti #angri",
+  "titolo_tiktok": "Aspettando il Natale",
+  "storie": [
+    {
+      "file": "social/media/2026-12-23/storia-1.jpg",
+      "origine": "foto/020-mise-en-place.jpg",
+      "scritta": "La tavola delle feste",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-23/storia-2.jpg",
+      "origine": "foto/047-cerimonia-verde-bianco.jpg",
+      "scritta": "Ogni traguardo merita una festa",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "3/20 con questo carosello, 5/20 con le 2 storie (dicembre: 2 storie uscite il 13/12)",
+    "facebook": "1/20",
+    "tiktok": "2/20 con questo carosello (dicembre: 1 uscito il 13/12)"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Nessun video in archivio: carosello. A 2 giorni da Natale tema villaggio di Natale: 023 e 022 mai pubblicate (023 proposta il 20/11 ma non uscita), 021 uscita solo come storia il 13/12. Nessun bambino: solo figurante adulta (022). Storie: 020 (tavola, nessuna persona) e 047 (allestimento, cartello con nome di battesimo, nessuna persona). Pagina Facebook collegata in getBrandSettings. Mai pubblicato nulla su Instagram/Facebook a dicembre: ultime 5 proposte senza risposta."
+}
