@@ -1,0 +1,29 @@
+{
+  "data": "2026-12-25",
+  "giorno": "venerdì",
+  "marchio": "spettacolando",
+  "reti": ["instagram", "facebook"],
+  "orario": "12:30",
+  "fuso": "Europe/Rome",
+  "tipo": "post",
+  "tema": "auguri di Natale: dama delle feste nel villaggio di Natale tra archi in pietra",
+  "media": ["social/media/2026-12-25/01.jpg"],
+  "media_origine": ["foto/022-villaggio-natale.jpg"],
+  "anteprima": "social/proposte/2026-12-25-anteprima.jpg",
+  "testo": "Buon Natale da tutti noi 🎄✨\nGrazie a chi quest'anno ci ha aperto le porte delle sue feste: ogni allestimento, ogni sorriso e ogni luce accesa sono stati un regalo anche per noi. Che questa giornata sia piena di calore e magia.\n\nStai già pensando alla prossima festa? Scrivici su WhatsApp al 334 349 9808 ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #buonnatale #natale2026 #auguridinatale #villaggiodinatale #magiadelnatale #allestimenti #eventi #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Buon Natale da Spettacolando Eventi 🎄✨ Per la tua prossima festa scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #buonnatale #natale #allestimenti #angri",
+  "nota_tiktok": "Venerdì da calendario solo Instagram: testo TikTok pronto ma non programmato.",
+  "storie": [
+    {"file": "social/media/2026-12-25/storia-1.jpg", "origine": "foto/021-villaggio-natale.jpg", "scritta": "Buon Natale · Spettacolando Eventi · Angri", "ora": "10:30"},
+    {"file": "social/media/2026-12-25/storia-2.jpg", "origine": "foto/044-cerimonia-verde-bianco.jpg", "scritta": "Il prossimo anno · lo festeggiamo insieme", "ora": "19:30"}
+  ],
+  "conteggio_mese": {
+    "instagram": "3/20 con questo post, 5/20 con le 2 storie (dicembre: 2 storie uscite il 13/12)",
+    "facebook": "1/20",
+    "tiktok": "1/20 (nessun TikTok previsto il venerdì)"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Natale: post singolo auguri con 022 (mai pubblicata su feed; proposta il 23/12 ma non uscita). Solo figurante adulta, nessun bambino. Storie: 021 (alberi e pacchi, nessuna persona; usata come storia il 13/12, scelta per tema natalizio) e 044 (allestimento cerimonia, mai usata, iniziali senza nomi). Pagina Facebook collegata in getBrandSettings. Nessun post programmato in Metricool per il 25/12."
+}
