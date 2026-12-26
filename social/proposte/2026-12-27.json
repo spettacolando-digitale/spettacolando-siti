@@ -1,0 +1,53 @@
+{
+  "data": "2026-12-27",
+  "giorno": "domenica",
+  "marchio": "spettacolando",
+  "reti": [
+    "tiktok"
+  ],
+  "orario": "18:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "festa a tema pasticceria in pastello: vetrina menta e rosa con tendina a righe, torta a piani, tavolino da tè con macaron, versione serale illuminata, chiusura con logo",
+  "media": [
+    "social/media/2026-12-27/01.jpg",
+    "social/media/2026-12-27/02.jpg",
+    "social/media/2026-12-27/03.jpg",
+    "social/media/2026-12-27/04.jpg",
+    "social/media/2026-12-27/05.jpg"
+  ],
+  "media_origine": [
+    "foto/003-pasticceria-pastello.jpg",
+    "foto/000-pasticceria-pastello.jpg",
+    "foto/008-pasticceria-pastello.jpg",
+    "foto/009-pasticceria-pastello.jpg",
+    "foto/010-pasticceria-pastello.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-27-anteprima.jpg",
+  "testo": "Una pasticceria tutta da vivere 🍰🌸\nVetrina menta e rosa, tendina a righe, torta a piani e un tavolino da tè con macaron e fiori freschi: una festa dolce dal primo all'ultimo dettaglio.\n\nVuoi un allestimento così per la tua festa? Scrivici su WhatsApp al 334 349 9808 ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #festaatema #pasticceria #allestimenti #sweettable #compleanno #eventi #decorazioni #angri #salerno",
+  "testo_tiktok": "Una pasticceria tutta da vivere 🍰🌸 Vetrina menta e rosa, torta a piani e tè con macaron. Per la tua festa scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #festaatema #pasticceria #allestimenti #angri",
+  "titolo_tiktok": "Una pasticceria tutta da vivere",
+  "nota_reti": "Domenica da calendario: solo TikTok (quota di dicembre libera). Testo Instagram pronto ma non programmato sul feed.",
+  "storie": [
+    {
+      "file": "social/media/2026-12-27/storia-1.jpg",
+      "origine": "foto/013-pasticceria-pastello.jpg",
+      "scritta": "Dolce come una festa · l'ultima domenica del 2026",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-27/storia-2.jpg",
+      "origine": "foto/011-pasticceria-pastello.jpg",
+      "scritta": "Il 2027 lo festeggiamo insieme · scriveteci per la vostra prossima festa",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "tiktok": "2/20 con questo carosello (dicembre: 1 uscito il 13/12)",
+    "instagram": "4/20 con le 2 storie (dicembre: 2 storie uscite il 13/12)",
+    "facebook": "0/20 (nessun post Facebook la domenica)"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Tema pasticceria pastello: mai pubblicato su TikTok, ultimo uso social a ottobre (004/006/007/012, non scelte qui). Foto senza persone. Nome sulla torta non leggibile nelle immagini scelte (000 è un dettaglio laterale). Storie con logo, nessuna persona. Metricool: nessun post programmato per il 27/12; Pagina Facebook collegata ma la domenica è solo TikTok."
+}
