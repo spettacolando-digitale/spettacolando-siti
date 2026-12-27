@@ -1,0 +1,55 @@
+{
+  "data": "2026-12-28",
+  "giorno": "lunedì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "facebook"
+  ],
+  "orario": "12:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "diciottesimo in bianco e rosa: torta a piani sotto arco floreale con fiocco, 18 luminoso con orsetti, iniziale luminosa tra i fiori, angolo profumi, chiusura con l'arco in campo largo",
+  "media": [
+    "social/media/2026-12-28/01.jpg",
+    "social/media/2026-12-28/02.jpg",
+    "social/media/2026-12-28/03.jpg",
+    "social/media/2026-12-28/04.jpg",
+    "social/media/2026-12-28/05.jpg"
+  ],
+  "media_origine": [
+    "foto/073-diciottesimo-bianco-rosa.jpg",
+    "foto/065-diciottesimo-bianco-rosa.jpg",
+    "foto/068-diciottesimo-bianco-rosa.jpg",
+    "foto/063-diciottesimo-bianco-rosa.jpg",
+    "foto/077-diciottesimo-bianco-rosa.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-28-anteprima.jpg",
+  "testo": "Diciott'anni tra rose, luce e orsetti 🤍🌸\nUna torta a tre piani sotto un arco di fiori con il fiocco, il 18 luminoso, la grande iniziale illuminata e un angolo profumi tutto da scoprire. Ogni dettaglio pensato per una sera che non si dimentica.\n\nIl tuo 18 o la tua festa sono nel 2027? Scrivici su WhatsApp al 334 349 9808 e iniziamo a progettarla insieme ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #diciottesimo #18anni #festadei18anni #allestimenti #archifloreali #partyplanner #eventi #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Diciott'anni tra rose, luce e orsetti 🤍🌸 Il tuo 18 è nel 2027? Scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #diciottesimo #18anni #allestimenti #angri",
+  "titolo_tiktok": "Diciott'anni tra rose, luce e orsetti",
+  "nota_tiktok": "lunedì solo Instagram (+Facebook) da calendario: testo TikTok pronto ma non programmato",
+  "storie": [
+    {
+      "file": "social/media/2026-12-28/storia-1.jpg",
+      "origine": "foto/076-diciottesimo-bianco-rosa.jpg",
+      "scritta": "18 anni da ricordare · Il 2027 è tutto da festeggiare",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-28/storia-2.jpg",
+      "origine": "foto/064-diciottesimo-bianco-rosa.jpg",
+      "scritta": "Fiori, luce e dolcezza · Scrivici su WhatsApp 334 349 9808",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "3/20 con questo carosello, 5/20 con le 2 storie (dicembre: solo 2 storie uscite il 13/12)",
+    "facebook": "1/20",
+    "tiktok": "1/20 (invariato)"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Nessun video in archivio. Tema diciottesimo bianco-rosa mai pubblicato (proposto 30/11 e 18/12, mai uscito); diverso dalle proposte della settimana (Alice, Natale, pasticceria). Nessuna persona, nessun nome leggibile (solo iniziale 'M' luminosa), nessun personaggio protetto. Aggancio fine anno: invito a prenotare le feste del 2027. Storia 1 con 076 intera su fondo sfocato per non tagliare il 18."
+}
