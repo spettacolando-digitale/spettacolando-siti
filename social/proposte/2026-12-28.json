@@ -50,7 +50,8 @@
     "tiktok": "1/20 (invariato)"
   },
   "programmabile": true,
-  "stato": "in attesa",
+  "stato": "non programmato",
   "nota": "Nessun video in archivio. Tema diciottesimo bianco-rosa mai pubblicato (proposto 30/11 e 18/12, mai uscito); diverso dalle proposte della settimana (Alice, Natale, pasticceria). Nessuna persona, nessun nome leggibile (solo iniziale 'M' luminosa), nessun personaggio protetto. Aggancio fine anno: invito a prenotare le feste del 2027. Storia 1 con 076 intera su fondo sfocato per non tagliare il 18.",
-  "email_thread_id": "1a2b9016fd85642b"
+  "email_thread_id": "1a2b9016fd85642b",
+  "nota_esito": "28/12 06:45 UTC: nessuna risposta all'email del 27/12, nulla programmato"
 }
