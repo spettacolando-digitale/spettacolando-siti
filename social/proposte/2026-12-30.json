@@ -1,0 +1,57 @@
+{
+  "data": "2026-12-30",
+  "giorno": "mercoledì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "tiktok",
+    "facebook"
+  ],
+  "orario": "18:30",
+  "fuso": "Europe/Rome",
+  "tipo": "carosello",
+  "tema": "festa tra stelle e nuvole in menta, azzurro e crema: arco di palloncini con stelle dorate, tavolo dolci con torta a due piani, quadretto in legno con la citazione, rosa sotto campana e aviatore in volo, chiusura in campo largo",
+  "media": [
+    "social/media/2026-12-30/01.jpg",
+    "social/media/2026-12-30/02.jpg",
+    "social/media/2026-12-30/03.jpg",
+    "social/media/2026-12-30/04.jpg",
+    "social/media/2026-12-30/05.jpg",
+    "social/media/2026-12-30/06.jpg"
+  ],
+  "media_origine": [
+    "foto/015-piccolo-principe.jpg",
+    "foto/033-piccolo-principe.jpg",
+    "foto/017-piccolo-principe.jpg",
+    "foto/018-piccolo-principe.jpg",
+    "foto/016-piccolo-principe.jpg",
+    "foto/019-piccolo-principe.jpg"
+  ],
+  "anteprima": "social/proposte/2026-12-30-anteprima.jpg",
+  "testo": "Tra stelle, nuvole e una rosa sotto la campana di vetro ⭐️🌹\nUn arco di palloncini menta, azzurro e crema, la torta a due piani tra i pianeti, l'aviatore in volo e una frase che vale per ogni festa: l'essenziale è invisibile agli occhi.\n\nIl 2027 sta arrivando: la tua prossima festa la sogniamo insieme? Scrivici su WhatsApp al 334 349 9808 ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #festaatema #battesimo #primocompleanno #allestimenti #palloncini #sweettable #partyplanner #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Tra stelle, nuvole e una rosa ⭐️🌹 La tua prossima festa la sogniamo insieme: scrivici su WhatsApp 334 349 9808 #spettacolandoeventi #festaatema #allestimenti #palloncini #angri",
+  "titolo_tiktok": "Tra stelle, nuvole e una rosa",
+  "storie": [
+    {
+      "file": "social/media/2026-12-30/storia-1.jpg",
+      "origine": "foto/046-cerimonia-verde-bianco.jpg",
+      "scritta": "Un anno di feste · Il 2027 lo progettiamo insieme",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2026-12-30/storia-2.jpg",
+      "origine": "foto/028-festa-viola.jpg",
+      "scritta": "Pronti per il 2027 · Scrivici su WhatsApp 334 349 9808",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "3/20 con questo carosello, 5/20 con le 2 storie (dicembre: solo 2 storie uscite il 13/12)",
+    "facebook": "1/20",
+    "tiktok": "2/20 con questo carosello (dicembre: 1 uscito il 13/12)"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Nessun video in archivio: carosello. Tema stelle/nuvole (foto 'piccolo-principe'): ultimo uso social 11/10 (oltre 8 settimane), proposto il 9/12 ma mai uscito; diverso dai temi della settimana (Natale, pasticceria, diciottesimo). Solo illustrazioni e allestimento, nessuna persona reale, nessun nome leggibile. Nel testo non si nomina il personaggio (solo stelle, rosa, aviatore e la citazione). Storie: 046 (cerimonia, iniziali senza nomi, mai pubblicata) e 028 (festa viola serale, ultimo uso 16/10; insegna con nome di battesimo). Pagina Facebook collegata in getBrandSettings. Metricool: nessun post programmato per il 30/12."
+}
