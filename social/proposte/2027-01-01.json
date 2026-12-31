@@ -1,0 +1,44 @@
+{
+  "data": "2027-01-01",
+  "giorno": "venerdì",
+  "marchio": "spettacolando",
+  "reti": [
+    "instagram",
+    "facebook"
+  ],
+  "orario": "12:30",
+  "fuso": "Europe/Rome",
+  "tipo": "post",
+  "tema": "pigiama party in rosa: tavolata con mascherine, specchietti e fasce, vestaglie appese, arco di palloncini e specchio con luci",
+  "media": [
+    "social/media/2027-01-01/01.jpg"
+  ],
+  "media_origine": [
+    "foto/035-pigiama-party.jpg"
+  ],
+  "anteprima": "social/proposte/2027-01-01-anteprima.jpg",
+  "testo": "Il 2027 comincia così: vestaglie rosa, mascherine, specchietti e un arco di palloncini che aspetta solo le invitate 💗\nUn pigiama party pensato in ogni dettaglio, dal tavolo beauty alla torta.\n\nBuon anno da tutti noi! La prima festa dell'anno la progettiamo insieme? Scrivici su WhatsApp al 334 349 9808 ✨\n\nSpettacolando Eventi · Angri\n\n#spettacolandoeventi #pigiamaparty #festaatema #festeperbambini #allestimenti #palloncini #partyplanner #buon2027 #angri #salerno",
+  "testo_facebook": "Stesso testo di Instagram, esce in automatico dalla Pagina Facebook collegata a Metricool.",
+  "testo_tiktok": "Nessun TikTok il venerdì (da calendario).",
+  "storie": [
+    {
+      "file": "social/media/2027-01-01/storia-1.jpg",
+      "origine": "foto/022-villaggio-natale.jpg",
+      "scritta": "Buon 2027 · Che sia un anno pieno di feste",
+      "ora": "10:30"
+    },
+    {
+      "file": "social/media/2027-01-01/storia-2.jpg",
+      "origine": "foto/041-alice.jpg",
+      "scritta": "La prima festa del 2027? · La sogniamo insieme · WhatsApp 334 349 9808",
+      "ora": "19:30"
+    }
+  ],
+  "conteggio_mese": {
+    "instagram": "1/20 con questo post, 3/20 con le 2 storie (gennaio: nulla uscito né programmato)",
+    "facebook": "1/20"
+  },
+  "programmabile": true,
+  "stato": "in attesa",
+  "nota": "Venerdì 1/1: post singolo Instagram (+ Facebook, Pagina collegata in getBrandSettings). Foto 035 mai usata sui social, nessun volto. Tema nuovo rispetto alla settimana (stelle/nuvole, pasticceria, diciottesimo). Storie: 022 (villaggio di Natale, mai pubblicata, figurante adulta in costume) e 041 (tavolino tè rosa, mai pubblicata, nessun personaggio nominato). Metricool: nessun post programmato a gennaio. Scartate 900 (costumi di personaggio protetto, volti) e 024/034 (marchio commerciale visibile)."
+}
